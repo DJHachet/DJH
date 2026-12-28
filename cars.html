@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cars | DJHVSULS</title>
-  <meta name="description" content="Cinematic car edits, event coverage and dealership content across the East Midlands." />
+  <title>Car Videographer &amp; Editor, East Midlands | DJHVSULS</title>
+  <meta name="description" content="Car videos filmed and edited in the East Midlands: dealership walkarounds, short-form edits for Reels and TikTok, event coverage and private sale videos." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:site_name" content="DJHVSULS" />
-  <meta property="og:title" content="Cars | DJHVSULS" />
-  <meta property="og:description" content="Cinematic car edits, event coverage and dealership content across the East Midlands." />
-  <meta property="og:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta property="og:title" content="Car Videographer &amp; Editor, East Midlands | DJHVSULS" />
+  <meta property="og:description" content="Car videos filmed and edited in the East Midlands: dealership walkarounds, short-form edits for Reels and TikTok, event coverage and private sale videos." />
+  <meta property="og:image" content="https://djhvsuls.uk/share.jpg" />
   <meta property="og:url" content="https://djhvsuls.uk/cars" />
   <link rel="canonical" href="https://djhvsuls.uk/cars" />
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://djhvsuls.uk/share.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Arimo:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -403,26 +403,59 @@
     }
     @media(max-width:600px){ .dealer-grid { grid-template-columns:1fr; } }
   </style>
-  <!-- v20260909000000 --></head>
+  <!-- v20260909000000 -->  <style>
+    /* menu groups: Work With Me / For Editors (native <details>, only one open at a time) */
+    .nav-right.sm-panel { justify-content:safe center; }
+    .nav-group { width:100%; }
+    .nav-group > summary { cursor:pointer; list-style:none; user-select:none; }
+    .nav-group > summary::-webkit-details-marker { display:none; }
+    .nav-group > summary svg { width:.42em; height:.42em; align-self:center; margin-left:auto; flex-shrink:0; color:var(--gold); transition:transform .3s; }
+    .nav-group[open] > summary svg { transform:rotate(180deg); }
+    .nav-sub { margin:.5rem 0 1.1rem; padding:.7rem 1.2rem; background:#17130c; border:1px solid rgba(233,200,64,.2); border-radius:4px; }
+    .nav-group[open] .nav-sub { animation:navsub .35s cubic-bezier(.2,.8,.2,1); }
+    @keyframes navsub { from { opacity:0; transform:translateY(-8px); } }
+    .nav-right.sm-panel .nav-sub .nav-link { font-size:clamp(1.4rem,3vw,1.75rem); line-height:1.3; padding:.14em 0; }
+    body.menu-open .nav-right.sm-panel .nav-sub .nav-link { transition-delay:0s; }
+    .nav-right.sm-panel .nav-link::before { content:none; }
+    .nav-right.sm-panel .nav-sub .nav-link::after { display:none; }
+    .nav-right.sm-panel .nav-sub .nav-link:hover { color:var(--gold); }
+    .nav-right.sm-panel .nav-link:focus-visible { outline:2px solid var(--gold); outline-offset:4px; border-radius:2px; }
+    .nav-right.sm-panel .nav-overlay-extra, .nav-overlay-signup { width:100%; }
+    .nav-right.sm-panel .nav-link::after { left:0; }
+    .nav-right.sm-panel .nav-link:hover::after { width:100%; }
+    .nav-group > summary.nav-link::after { display:none; }
+    @media(prefers-reduced-motion:reduce){ .nav-group[open] .nav-sub { animation:none; } }
+  </style>
+</head>
 <body>
   <nav id="nav" class="solid">
-    <a href="/" class="nav-logo"><img src="LogoDJH_for_pfp.png" alt="DJHVSULS" /></a>
+    <a href="/" class="nav-logo"><img src="logo.png" alt="DJHVSULS" /></a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
       <div class="sm-prelayer sm-prelayer-1"></div>
       <div class="sm-prelayer sm-prelayer-2"></div>
     </div>
     <div class="nav-right sm-panel">
-      <a href="services" class="nav-link" data-num="01">Services</a>
-      <a href="shop" class="nav-link" data-num="02">Shop</a>
-      <a href="about" class="nav-link" data-num="03">About</a>
-      <a href="cars" class="nav-link active" data-num="04">Cars</a>
-      <a href="motion" class="nav-link" data-num="05">Motion</a>
-      <a href="specads" class="nav-link" data-num="06">Spec Ads</a>
-      <a href="bts" class="nav-link" data-num="07">BTS</a>
-      <a href="photos" class="nav-link" data-num="08">Photos</a>
-      <a href="gear" class="nav-link" data-num="09">Gear</a>
-      <a href="tips" class="nav-link" data-num="10">Tips</a>
+      <details class="nav-group" name="site-menu" open>
+        <summary class="nav-link">Work With Me <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="services" class="nav-link">Services</a>
+          <a href="cars" class="nav-link active" aria-current="page">Cars</a>
+          <a href="motion" class="nav-link">Motion</a>
+          <a href="specads" class="nav-link">Spec Ads</a>
+          <a href="photos" class="nav-link">Photos</a>
+        </div>
+      </details>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">For Editors <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="shop" class="nav-link">Shop</a>
+          <a href="gear" class="nav-link">Gear</a>
+          <a href="tips" class="nav-link">Tips</a>
+        </div>
+      </details>
+      <a href="bts" class="nav-link">Behind The Scenes</a>
+      <a href="about" class="nav-link">About</a>
       <div class="nav-overlay-extra">
         <span class="noe-label">Get in touch</span>
         <a href="mailto:contact@djhvsuls.uk">contact@djhvsuls.uk</a>
@@ -444,7 +477,7 @@
   <section class="page-hero">
     <a href="/" class="back-link">&larr; Back to Home</a>
     <div class="eyebrow">Cars</div>
-    <h1 class="h-xl">Cars</h1>
+    <h1 class="h-xl">Car Videography</h1>
     <p class="body-txt">Car videos that show what a car is actually like &mdash; how it sits, how it sounds and the details that make it worth a closer look. Event coverage, showcase edits and social cuts, filmed on location or edited from footage you send.</p>
   </section>
 
@@ -511,7 +544,7 @@
       <div class="work-num">04</div>
       <div class="work-tag">Short-Form &middot; Filmed &amp; Edited by DJH</div>
       <h2 class="h-md work-title">Porsche Centre &mdash; Part 2</h2>
-      <p class="body-txt work-desc">Horizontal footage turned sideways to fill a vertical Instagram frame, so the car fills the whole screen with no black bars. More car, less empty space, on the screen most people will watch it on.</p>
+      <p class="body-txt work-desc">Shot and framed for vertical social feeds, so the car fills the whole screen with no black bars. More car, less empty space, on the screen most people will watch it on.</p>
       <p class="credit">Filmed &amp; edited by DJH &middot; Car meet hosted by <a href="https://www.instagram.com/steelcityporsche/" target="_blank" rel="noopener">@steelcityporsche</a></p>
     </div>
   </section>
@@ -654,11 +687,12 @@
     <div class="dealer">
       <h3 class="dealer-h">What that means for a dealership</h3>
       <div class="dealer-grid">
-        <div><h4>One shoot, two uses</h4><p>A full walkaround for the listing, plus a short cut for socials, from the same session.</p></div>
+        <div><h4>One shoot, two formats</h4><p>A 1&ndash;3 minute walkaround for the listing and a short-form edit for Reels, TikTok and Shorts, both shot and edited properly. Pick one, or get both from the same visit.</p></div>
         <div><h4>The details buyers check</h4><p>Wheels and tyres, interior condition, and the spec that justifies the price, shown clearly.</p></div>
         <div><h4>A consistent look across your stock</h4><p>The same standard of filming, framing and grade on every car, so your page looks like one dealership rather than a mix of random videos.</p></div>
         <div><h4>Works around your forecourt</h4><p>A compact setup that&rsquo;s in and out quickly, around your customers and your day.</p></div>
       </div>
+      <a href="contact?enquiry=Dealership%20Content" class="btn-gold" style="margin-top:2rem;">Get a Dealership Quote &rarr;</a>
     </div>
     <div class="stock">
       <h3 class="stock-h">Your stock deserves to stand out.</h3>
@@ -684,7 +718,7 @@
 
   <footer>
     <div class="footer-inner">
-      <img src="LogoDJH_for_pfp.png" alt="DJHVSULS" />
+      <img src="logo.png" alt="DJHVSULS" />
       <div class="footer-social">
         <a href="services">Services</a>
         <a href="shop">Shop</a>
@@ -703,7 +737,7 @@
         &middot;
         <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
       </span>
-      <span class="footer-copy">contact@djhvsuls.uk &middot; &copy; 2026 DJHVSULS &middot; Nottinghamshire, UK</span>
+      <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2026 DJHVSULS &middot; Nottinghamshire, UK</span>
     </div>
   </footer>
   </div><!-- /#pagewrap -->
@@ -1309,7 +1343,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="LogoDJH_for_pfp.png" alt="DJHVSULS">'+
+        '<img src="logo.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+

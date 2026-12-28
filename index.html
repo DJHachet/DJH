@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DJHVSULS | Automotive Videographer &amp; Video Editor in Nottinghamshire</title>
-  <meta name="description" content="DJHVSULS: car, product and business videos filmed and edited by Samuel Coupe in Nottinghamshire, with on-location filming across the East Midlands." />
+  <title>Video Editor &amp; Videographer in Nottinghamshire | DJHVSULS</title>
+  <meta name="description" content="Freelance video editor and videographer in Nottinghamshire. Car, product and business videos filmed across the East Midlands, or edited from your footage." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:site_name" content="DJHVSULS" />
-  <meta property="og:title" content="DJHVSULS | Automotive Videographer &amp; Video Editor in Nottinghamshire" />
-  <meta property="og:description" content="DJHVSULS: car, product and business videos filmed and edited by Samuel Coupe in Nottinghamshire, with on-location filming across the East Midlands." />
-  <meta property="og:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta property="og:title" content="Video Editor &amp; Videographer in Nottinghamshire | DJHVSULS" />
+  <meta property="og:description" content="Freelance video editor and videographer in Nottinghamshire. Car, product and business videos filmed across the East Midlands, or edited from your footage." />
+  <meta property="og:image" content="https://djhvsuls.uk/share.jpg" />
   <meta property="og:url" content="https://djhvsuls.uk/" />
   <link rel="canonical" href="https://djhvsuls.uk/" />
   <script type="application/ld+json">
@@ -33,7 +33,7 @@
         "name": "Samuel Coupe",
         "url": "https://djhvsuls.uk/",
         "image": "https://djhvsuls.uk/sam-coupe-djhvsuls.jpg",
-        "jobTitle": "Videographer and Video Editor",
+        "jobTitle": "Video Editor and Videographer",
         "brand": {
           "@type": "Brand",
           "name": "DJHVSULS"
@@ -45,15 +45,91 @@
           "addressCountry": "GB"
         },
         "sameAs": [
-          "https://www.instagram.com/djh.vsuls/"
-        ]
+          "https://www.instagram.com/djh.vsuls/",
+          "https://www.youtube.com/@DJH_PROD",
+          "https://www.facebook.com/profile.php?id=61591720670716",
+          "https://www.linkedin.com/in/sam-coupe-0584b5370/"
+        ],
+        "alternateName": "Sam Coupe"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://djhvsuls.uk/#business",
+        "name": "DJHVSULS",
+        "url": "https://djhvsuls.uk/",
+        "description": "Video editing, videography and motion design for cars, dealerships and businesses.",
+        "image": "https://djhvsuls.uk/share.jpg",
+        "logo": "https://djhvsuls.uk/logo.png",
+        "email": "contact@djhvsuls.uk",
+        "founder": {
+          "@id": "https://djhvsuls.uk/#person"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Nottinghamshire",
+          "addressCountry": "GB"
+        },
+        "areaServed": [
+          "Nottingham",
+          "Derby",
+          "Mansfield",
+          "Newark",
+          "East Midlands"
+        ],
+        "sameAs": [
+          "https://www.instagram.com/djh.vsuls/",
+          "https://www.youtube.com/@DJH_PROD",
+          "https://www.facebook.com/profile.php?id=61591720670716",
+          "https://www.linkedin.com/in/sam-coupe-0584b5370/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Video services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Video editing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "On-location filming"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Dealership video content"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Event coverage"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Motion graphics"
+              }
+            }
+          ]
+        }
       }
     ]
   }
   </script>
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://djhvsuls.uk/share.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Arimo:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -129,6 +205,7 @@
     .nav-toggle span:nth-child(2){ width:20px; }
     /* nav colour transition: dark on gold hero, white once scrolled to black */
     nav.nav-on-gold .nav-toggle span { background:#090909 !important; }
+    body.menu-open nav.nav-on-gold .nav-toggle span { background:var(--white) !important; }
     nav.nav-on-gold .nav-logo img { filter:brightness(0) !important; } /* makes logo solid black on gold */
 
     .nav-toggle:hover span:nth-child(2){ width:26px; }
@@ -261,7 +338,7 @@
     /* video-in-text hero */
     h1.vit-eyebrow { font-weight:400; margin-top:0; }   /* the eyebrow is the page's main heading; keep it looking exactly like before */
     .vit-eyebrow { font-family:'Bebas Neue',sans-serif; font-size:clamp(1rem,2vw,1.5rem); letter-spacing:.28em; text-transform:uppercase; color:var(--gold); text-align:center; margin-bottom:2.2rem; }
-    .vit-wrap { position:relative; width:min(96vw,1350px); margin:0 auto; display:flex; align-items:center; justify-content:center; }
+    .vit-wrap { position:relative; width:min(100%,1350px); margin:0 auto; display:flex; align-items:center; justify-content:center; }
     .vit-heading { font-family:'Bebas Neue', sans-serif; font-weight:400; color:#090909;
       font-size:clamp(3.5rem, 13vw, 12rem); line-height:.86; letter-spacing:.02em; text-align:center; margin:0;
       transition:color .1s linear; }
@@ -272,11 +349,11 @@
     .vit-rot .vit-line.is-on { visibility:visible; clip-path:inset(0 0 0 0); transform:none; transition:clip-path .85s cubic-bezier(.77,0,.18,1), transform .85s cubic-bezier(.77,0,.18,1); }
     .vit-rot .vit-line.is-out { visibility:visible; clip-path:inset(100% 0 0 0); transform:translateY(-8%); transition:clip-path .7s cubic-bezier(.77,0,.18,1), transform .7s cubic-bezier(.77,0,.18,1), visibility 0s .7s; }
     @media(prefers-reduced-motion:reduce){ .vit-rot .vit-line{transition:none!important} }
-    .vit-sub { text-align:center; font-size:clamp(.72rem,1.2vw,.85rem); color:var(--grey-mid,rgba(240,239,233,0.62)); margin:1.6rem 0 2rem; letter-spacing:.03em; }
+    .vit-sub { text-align:center; line-height:1.5; font-size:clamp(.95rem,1.3vw,1.1rem); color:var(--grey-mid,rgba(240,239,233,0.62)); margin:1.6rem 0 2rem; letter-spacing:.03em; }
     .hero-btn-primary { display:inline-block !important; font-family:'Bebas Neue',sans-serif; font-size:1rem; letter-spacing:.1em; color:var(--gold) !important; background:var(--black) !important; padding:.85rem 2.2rem !important; border-radius:4px; text-decoration:none; border:none !important; margin:0 !important; transition:transform .2s, background .2s; }
-    .hero-btn-primary:hover { transform:translateY(-2px); background:#1a1a1a; }
+    .hero-btn-primary:hover { transform:translateY(-2px); background:#2a2a2a !important; }
     .hero-btn-outline { display:inline-block !important; font-family:'Bebas Neue',sans-serif; font-size:1rem; letter-spacing:.1em; color:var(--black) !important; background:transparent !important; border:2px solid var(--black) !important; padding:.8rem 2.2rem !important; border-radius:4px; text-decoration:none; margin:0 !important; transition:transform .2s, background .2s, color .2s; }
-    .hero-btn-outline:hover { background:var(--black); color:var(--gold); transform:translateY(-2px); }
+    .hero-btn-outline:hover { background:var(--black) !important; color:var(--gold) !important; transform:translateY(-2px); }
     .vit-btns { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
     .vit-btns .hero-cta { margin-left:0 !important; }
     .hero-tag { display:inline-flex; align-items:center; gap:.5rem; font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin-bottom:1.4rem; }
@@ -357,7 +434,7 @@
       .about-right,.contact-right{padding:4rem 1.5rem;}
       .disc-desc{display:none;}
     }
-    @media(max-width:600px){ .stats-grid{grid-template-columns:1fr;} .hero-bottom{gap:1rem;} .hero-cta{margin-left:0;} }
+    @media(max-width:600px){ .stats-grid{grid-template-columns:1fr;} .hero-bottom{gap:1rem;flex-wrap:nowrap;} .h-stat-l{letter-spacing:.04em;} .hero-cta{margin-left:0;} }
     .about-strip { border-top:1px solid var(--border); padding:5rem 2.5rem; }
     .notcar a { color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(233,200,64,.35); white-space:nowrap; }
     .notcar a:hover { border-color:var(--gold); }
@@ -406,9 +483,14 @@
       .cmp td.is-djh { border-left:1px solid rgba(233,200,64,.22); border-right:1px solid rgba(233,200,64,.22); border-bottom:0 !important; }
       .cmp td.is-djh::before { color:var(--gold); }
     }
-    .about-strip-inner { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; max-width:1400px; margin:0 auto; }
+    .about-photo { margin:0; }
+    .about-photo img { display:block; width:100%; height:auto; border:1px solid var(--border); border-radius:4px; }
+    .about-photo figcaption { margin-top:.6rem; font-size:.75rem; color:var(--grey-mid); }
+    .about-photo figcaption a { color:var(--gold); }
+    .about-strip-inner { display:grid; grid-template-columns:.8fr 1fr 1fr; gap:3.5rem; align-items:center; max-width:1400px; margin:0 auto; }
     .about-strip .stats-grid { margin-top:0; }
-    @media(max-width:900px){ .about-strip{padding:3.5rem 1.5rem;} .about-strip-inner{grid-template-columns:1fr;gap:2.5rem;} }
+    @media(max-width:1200px){ .about-strip-inner{grid-template-columns:.8fr 1fr;} .about-strip .stats-grid{grid-column:1/-1;} }
+    @media(max-width:900px){ .about-strip{padding:3.5rem 1.5rem;} .about-strip-inner{grid-template-columns:1fr;gap:2.5rem;} .about-photo{max-width:420px;} }
 
     .cat-media, .work-media { overflow: visible !important; }
     .tilt-wrap { overflow: visible !important; }
@@ -584,7 +666,30 @@
       .intro-frame,.intro-tick,.intro-logo,.intro-tagline{ animation:none !important; opacity:1 !important; transform:none !important; }
     }
   </style>
-<!-- v20260909000000 --></head>
+<!-- v20260909000000 -->  <style>
+    /* menu groups: Work With Me / For Editors (native <details>, only one open at a time) */
+    .nav-right.sm-panel { justify-content:safe center; }
+    .nav-group { width:100%; }
+    .nav-group > summary { cursor:pointer; list-style:none; user-select:none; }
+    .nav-group > summary::-webkit-details-marker { display:none; }
+    .nav-group > summary svg { width:.42em; height:.42em; align-self:center; margin-left:auto; flex-shrink:0; color:var(--gold); transition:transform .3s; }
+    .nav-group[open] > summary svg { transform:rotate(180deg); }
+    .nav-sub { margin:.5rem 0 1.1rem; padding:.7rem 1.2rem; background:#17130c; border:1px solid rgba(233,200,64,.2); border-radius:4px; }
+    .nav-group[open] .nav-sub { animation:navsub .35s cubic-bezier(.2,.8,.2,1); }
+    @keyframes navsub { from { opacity:0; transform:translateY(-8px); } }
+    .nav-right.sm-panel .nav-sub .nav-link { font-size:clamp(1.4rem,3vw,1.75rem); line-height:1.3; padding:.14em 0; }
+    body.menu-open .nav-right.sm-panel .nav-sub .nav-link { transition-delay:0s; }
+    .nav-right.sm-panel .nav-link::before { content:none; }
+    .nav-right.sm-panel .nav-sub .nav-link::after { display:none; }
+    .nav-right.sm-panel .nav-sub .nav-link:hover { color:var(--gold); }
+    .nav-right.sm-panel .nav-link:focus-visible { outline:2px solid var(--gold); outline-offset:4px; border-radius:2px; }
+    .nav-right.sm-panel .nav-overlay-extra, .nav-overlay-signup { width:100%; }
+    .nav-right.sm-panel .nav-link::after { left:0; }
+    .nav-right.sm-panel .nav-link:hover::after { width:100%; }
+    .nav-group > summary.nav-link::after { display:none; }
+    @media(prefers-reduced-motion:reduce){ .nav-group[open] .nav-sub { animation:none; } }
+  </style>
+</head>
 <body>
   <div id="pagebg"><div class="goldfade"></div></div>
   <!-- HOMEPAGE FIRST-LOAD INTRO -->
@@ -592,7 +697,7 @@
     <div class="intro-frame">
       <span class="intro-tick tl"></span><span class="intro-tick tr"></span>
       <span class="intro-tick bl"></span><span class="intro-tick br"></span>
-      <img class="intro-logo" src="LogoDJH_for_pfp.png" alt="DJHVSULS" />
+      <img class="intro-logo" src="logo.png" alt="DJHVSULS" />
     </div>
     <div class="intro-tagline">CUT &middot; GRADE &middot; DELIVER</div>
     <div class="intro-count" id="introCount">000</div>
@@ -645,23 +750,33 @@
   </script>
 
   <nav id="nav">
-    <a href="/" class="nav-logo"><img src="LogoDJH_for_pfp.png" alt="DJHVSULS" /></a>
+    <a href="/" class="nav-logo"><img src="logo.png" alt="DJHVSULS" /></a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
       <div class="sm-prelayer sm-prelayer-1"></div>
       <div class="sm-prelayer sm-prelayer-2"></div>
     </div>
     <div class="nav-right sm-panel">
-      <a href="services" class="nav-link" data-num="01">Services</a>
-      <a href="shop" class="nav-link" data-num="02">Shop</a>
-      <a href="about" class="nav-link" data-num="03">About</a>
-      <a href="cars" class="nav-link" data-num="04">Cars</a>
-      <a href="motion" class="nav-link" data-num="05">Motion</a>
-      <a href="specads" class="nav-link" data-num="06">Spec Ads</a>
-      <a href="bts" class="nav-link" data-num="07">BTS</a>
-      <a href="photos" class="nav-link" data-num="08">Photos</a>
-      <a href="gear" class="nav-link" data-num="09">Gear</a>
-      <a href="tips" class="nav-link" data-num="10">Tips</a>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">Work With Me <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="services" class="nav-link">Services</a>
+          <a href="cars" class="nav-link">Cars</a>
+          <a href="motion" class="nav-link">Motion</a>
+          <a href="specads" class="nav-link">Spec Ads</a>
+          <a href="photos" class="nav-link">Photos</a>
+        </div>
+      </details>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">For Editors <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="shop" class="nav-link">Shop</a>
+          <a href="gear" class="nav-link">Gear</a>
+          <a href="tips" class="nav-link">Tips</a>
+        </div>
+      </details>
+      <a href="bts" class="nav-link">Behind The Scenes</a>
+      <a href="about" class="nav-link">About</a>
       <a href="contact" class="nav-book">Contact</a>
       <div class="nav-overlay-extra">
         <span class="noe-label">Get in touch</span>
@@ -818,6 +933,10 @@
 
   <section class="about-strip reveal">
     <div class="about-strip-inner">
+      <figure class="about-photo">
+        <img src="sam-coupe-event.jpg" width="800" height="1000" alt="Sam Coupe at a car event, wearing a DJHVSULS.UK hoodie" loading="lazy" />
+        <figcaption>Photo: <a href="https://www.instagram.com/thomashedgephotography/" target="_blank" rel="noopener">@thomashedgephotography</a></figcaption>
+      </figure>
       <div class="about-strip-left">
         <div class="eyebrow">About DJHVSULS</div>
         <h2 class="h-md" style="margin-bottom:1.25rem;">Motion. Film.<br/>Craft.</h2>
@@ -867,14 +986,14 @@
     <div class="contact-right">
       <a href="https://calendly.com/djhvsuls" target="_blank" rel="noopener" class="c-row"><div><span class="c-lbl">Schedule a Call</span><span class="c-val">Book a free chat</span></div><span class="c-arr">&rarr;</span></a>
       <a href="contact" class="c-row"><div><span class="c-lbl">Start a Project</span><span class="c-val">Send a brief &middot; reply in 24 hours</span></div><span class="c-arr">&rarr;</span></a>
-      <a href="https://www.linkedin.com/in/sam-coupe-0584b5370/" target="_blank" rel="noopener" class="c-row"><div><span class="c-lbl">LinkedIn</span><span class="c-val">Samuel Coupe</span></div><span class="c-arr">&rarr;</span></a>
+      <a href="mailto:contact@djhvsuls.uk" class="c-row"><div><span class="c-lbl">Email</span><span class="c-val">contact@djhvsuls.uk</span></div><span class="c-arr">&rarr;</span></a>
       <a href="contact" class="c-btn">Contact &rarr;</a>
     </div>
   </section>
 
   <footer>
     <div class="footer-inner">
-      <img src="LogoDJH_for_pfp.png" alt="DJHVSULS" />
+      <img src="logo.png" alt="DJHVSULS" />
       <div class="footer-social">
         <a href="services">Services</a>
         <a href="shop">Shop</a>
@@ -893,7 +1012,7 @@
         &middot;
         <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
       </span>
-      <span class="footer-copy">Established 2020 &middot; contact@djhvsuls.uk &middot; &copy; 2026 DJHVSULS. All rights reserved. &middot; Nottinghamshire, UK</span>
+      <span class="footer-copy">Established 2020 &middot; <a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2026 DJHVSULS. All rights reserved. &middot; Nottinghamshire, UK</span>
     </div>
   </footer>
   </div><!-- /#pagewrap -->
@@ -1259,9 +1378,9 @@
     })();
   </script>
 
-  <!-- ===== TRY DJH FOR £50 OFFER (side pop-up halfway down or after 20s; only comes back on refresh) =====
+  <!-- ===== TRY DJH FOR £50 OFFER (side pop-up halfway down or after 30s; only comes back on refresh) =====
        Shows again on reload or a new visit. -->
-  <script data-copy="home" data-offer="try-djh" data-corner="timer:20,half" data-bottom="off">
+  <script data-copy="home" data-offer="try-djh" data-corner="timer:30,half" data-bottom="off">
 (function () {
   if (window.__djhBE) return; window.__djhBE = true;
 
@@ -1656,7 +1775,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="LogoDJH_for_pfp.png" alt="DJHVSULS">'+
+        '<img src="logo.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+

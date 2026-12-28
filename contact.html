@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | DJHVSULS</title>
-  <meta name="description" content="Get in touch with DJHVSULS, an automotive-focused video editor and videographer. Send a brief and let's make something worth watching." />
+  <title>Hire a Video Editor in Nottinghamshire | DJHVSULS</title>
+  <meta name="description" content="Need a video editor or videographer? Send DJHVSULS a quick brief, email or book a free call. Reply within 24 hours, with a price and no obligation." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:site_name" content="DJHVSULS" />
-  <meta property="og:title" content="Contact | DJHVSULS" />
-  <meta property="og:description" content="Get in touch with DJHVSULS, an automotive-focused video editor and videographer. Send a brief and let's make something worth watching." />
-  <meta property="og:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta property="og:title" content="Hire a Video Editor in Nottinghamshire | DJHVSULS" />
+  <meta property="og:description" content="Need a video editor or videographer? Send DJHVSULS a quick brief, email or book a free call. Reply within 24 hours, with a price and no obligation." />
+  <meta property="og:image" content="https://djhvsuls.uk/share.jpg" />
   <meta property="og:url" content="https://djhvsuls.uk/contact" />
   <link rel="canonical" href="https://djhvsuls.uk/contact" />
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://djhvsuls.uk/share.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Arimo:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -118,6 +118,7 @@
       padding: 0.45rem 0.9rem;
       border-radius: 3px;
     }
+    .info-pill::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
     .info-pill span { color: var(--white); }
 
     /* ── POST PRODUCTION NOTE ── */
@@ -148,6 +149,14 @@
     .field-group { display: flex; flex-direction: column; gap: 1.1rem; margin-bottom: 1.5rem; }
     .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
     .field { display: flex; flex-direction: column; gap: 0.4rem; }
+    .form-step .field + .field { margin-top: 1.25rem; }
+    #contact-form, .success-screen { margin-bottom: 3.5rem; }
+    .form-title, #contact-form, .ff-note { scroll-margin-top: 110px; }
+    .quick { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 2.5rem; }
+    .quick-btn { font-family: 'Bebas Neue', sans-serif; font-size: 1.05rem; letter-spacing: 0.08em; padding: 0.8rem 1.5rem; border: 1px solid rgba(233,200,64,0.4); border-radius: 4px; color: var(--gold); text-decoration: none; transition: background 0.2s, transform 0.2s; }
+    .quick-btn:hover { background: var(--mid2); transform: translateY(-2px); }
+    .quick-btn.gold { background: var(--gold); color: var(--black); }
+    .quick-btn:focus-visible { outline: 2px solid var(--white); outline-offset: 3px; }
 
     label {
       font-size: 0.68rem;
@@ -530,7 +539,6 @@
     .start-name { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; letter-spacing: 0.04em; line-height: 1; }
     .start-desc { font-size: 0.82rem; color: var(--grey-mid); line-height: 1.6; }
     .start-go { margin-top: auto; padding-top: 0.5rem; font-family: 'Bebas Neue', sans-serif; font-size: 1.05rem; letter-spacing: 0.08em; color: var(--gold); }
-    .start-call { margin-top: 0.9rem; font-size: 0.8rem; color: var(--grey); }
     .ff-note { margin:0 0 2rem; padding:1.4rem 1.5rem; border:1px solid rgba(233,200,64,0.4); border-radius:4px; background:linear-gradient(180deg, rgba(233,200,64,0.07), rgba(233,200,64,0.02)), var(--mid); scroll-margin-top:90px; }
     .ff-note-top { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; }
     .ff-note-tag { font-size:0.62rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); }
@@ -538,16 +546,38 @@
     .ff-note h3 { font-family:'Bebas Neue', sans-serif; font-weight:400; font-size:1.6rem; letter-spacing:0.04em; margin:0.2rem 0 0.6rem; }
     .ff-note p { font-size:0.85rem; color:var(--grey-mid); line-height:1.7; }
     .ff-note .ff-note-terms { font-size:0.72rem; color:var(--grey); margin-top:0.6rem; }
-    .start-call a { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(233,200,64,0.3); }
     @media (max-width: 640px) { .calm { padding: 1.6rem 1.25rem; } .start-grid { grid-template-columns: 1fr; } }
   </style>
-  <!-- v20260909000000 --></head>
+  <!-- v20260909000000 -->  <style>
+    /* menu groups: Work With Me / For Editors (native <details>, only one open at a time) */
+    .nav-right.sm-panel { justify-content:safe center; }
+    .nav-group { width:100%; }
+    .nav-group > summary { cursor:pointer; list-style:none; user-select:none; }
+    .nav-group > summary::-webkit-details-marker { display:none; }
+    .nav-group > summary svg { width:.42em; height:.42em; align-self:center; margin-left:auto; flex-shrink:0; color:var(--gold); transition:transform .3s; }
+    .nav-group[open] > summary svg { transform:rotate(180deg); }
+    .nav-sub { margin:.5rem 0 1.1rem; padding:.7rem 1.2rem; background:#17130c; border:1px solid rgba(233,200,64,.2); border-radius:4px; }
+    .nav-group[open] .nav-sub { animation:navsub .35s cubic-bezier(.2,.8,.2,1); }
+    @keyframes navsub { from { opacity:0; transform:translateY(-8px); } }
+    .nav-right.sm-panel .nav-sub .nav-link { font-size:clamp(1.4rem,3vw,1.75rem); line-height:1.3; padding:.14em 0; }
+    body.menu-open .nav-right.sm-panel .nav-sub .nav-link { transition-delay:0s; }
+    .nav-right.sm-panel .nav-link::before { content:none; }
+    .nav-right.sm-panel .nav-sub .nav-link::after { display:none; }
+    .nav-right.sm-panel .nav-sub .nav-link:hover { color:var(--gold); }
+    .nav-right.sm-panel .nav-link:focus-visible { outline:2px solid var(--gold); outline-offset:4px; border-radius:2px; }
+    .nav-right.sm-panel .nav-overlay-extra, .nav-overlay-signup { width:100%; }
+    .nav-right.sm-panel .nav-link::after { left:0; }
+    .nav-right.sm-panel .nav-link:hover::after { width:100%; }
+    .nav-group > summary.nav-link::after { display:none; }
+    @media(prefers-reduced-motion:reduce){ .nav-group[open] .nav-sub { animation:none; } }
+  </style>
+</head>
 <body>
 
   <!-- NAV -->
   <nav>
     <a href="/" class="nav-logo">
-      <img src="LogoDJH_for_pfp.png" alt="DJHVSULS" />
+      <img src="logo.png" alt="DJHVSULS" />
     </a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
@@ -555,17 +585,26 @@
       <div class="sm-prelayer sm-prelayer-2"></div>
     </div>
     <div class="nav-right sm-panel">
-      <a href="/" class="nav-link" data-num="01">Home</a>
-      <a href="services" class="nav-link" data-num="02">Services</a>
-      <a href="shop" class="nav-link" data-num="03">Shop</a>
-      <a href="about" class="nav-link" data-num="04">About</a>
-      <a href="cars" class="nav-link" data-num="05">Cars</a>
-      <a href="motion" class="nav-link" data-num="06">Motion</a>
-      <a href="specads" class="nav-link" data-num="07">Spec Ads</a>
-      <a href="bts" class="nav-link" data-num="08">BTS</a>
-      <a href="photos" class="nav-link" data-num="09">Photos</a>
-      <a href="gear" class="nav-link" data-num="10">Gear</a>
-      <a href="tips" class="nav-link" data-num="11">Tips</a>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">Work With Me <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="services" class="nav-link">Services</a>
+          <a href="cars" class="nav-link">Cars</a>
+          <a href="motion" class="nav-link">Motion</a>
+          <a href="specads" class="nav-link">Spec Ads</a>
+          <a href="photos" class="nav-link">Photos</a>
+        </div>
+      </details>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">For Editors <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="shop" class="nav-link">Shop</a>
+          <a href="gear" class="nav-link">Gear</a>
+          <a href="tips" class="nav-link">Tips</a>
+        </div>
+      </details>
+      <a href="bts" class="nav-link">Behind The Scenes</a>
+      <a href="about" class="nav-link">About</a>
       <div class="nav-overlay-extra">
         <span class="noe-label">Get in touch</span>
         <a href="mailto:contact@djhvsuls.uk">contact@djhvsuls.uk</a>
@@ -589,46 +628,10 @@
     <div class="page-eyebrow">Get In Touch</div>
     <h1 class="page-title">Let's make something<br/><em>worth watching.</em></h1>
     <p class="page-sub">Tell me what you need and I'll get back to you within 24 hours. A few lines is enough to start — what the video is for and where it'll be posted helps most.</p>
-
-    <!-- Info pills -->
-    <div class="info-pills">
-      <div class="info-pill">⏱ <span>2–8 Day Turnaround After Filming</span></div>
-      <div class="info-pill">🔁 <span>Revisions Included</span></div>
-      <div class="info-pill">✦ <span>100% Human. No AI.</span></div>
-      <div class="info-pill">📍 <span>Nottinghamshire, UK · GMT</span></div>
-      <div class="info-pill">🎥 <span>On-Location Filming · East Midlands</span></div>
-      <div class="info-pill">💬 <span>Reply within 24 hours</span></div>
+    <div class="quick">
+      <a href="mailto:contact@djhvsuls.uk" class="quick-btn gold">Email Me</a>
+      <a href="https://calendly.com/djhvsuls" target="_blank" rel="noopener" class="quick-btn">Book a Free Call</a>
     </div>
-
-    <!-- Post production note -->
-    <div class="post-note">
-      🎬 <strong>Filming & post-production available:</strong> I can film on location — cars, property, products — or edit footage you already have. Either way, I do the editing, grading and sound design myself. Just say which you need in your brief.
-    </div>
-
-    <!-- What Happens Next -->
-    <div class="whn">
-      <div class="whn-title">What Happens Next</div>
-      <div class="whn-steps">
-        <div class="whn-step"><span class="whn-num">1</span><div><strong>You send a brief</strong><p>Build your edit or fill in the form &mdash; whatever&rsquo;s easiest. Takes a couple of minutes.</p></div></div>
-        <div class="whn-step"><span class="whn-num">2</span><div><strong>I reply within 24 hours</strong><p>I&rsquo;ll come back with how I&rsquo;d approach it, a price and any questions &mdash; no obligation.</p></div></div>
-        <div class="whn-step"><span class="whn-num">3</span><div><strong>We lock it in</strong><p>Once we&rsquo;ve agreed what&rsquo;s included and when, payment confirms the booking. The finished video is usually with you 2&ndash;8 days after filming.</p></div></div>
-      </div>
-    </div>
-
-    <!-- Reassurance -->
-    <section class="calm" aria-labelledby="calm-title">
-      <div class="calm-eyebrow">No pressure</div>
-      <h2 class="calm-title" id="calm-title">A little unsure about reaching out?</h2>
-      <p class="calm-thought">&ldquo;What if I get something wrong? What if I don&rsquo;t explain myself properly, or don&rsquo;t know how to answer something?&rdquo;</p>
-      <p>Honestly, don&rsquo;t worry. I know what it&rsquo;s like to overthink things or feel unsure about reaching out.</p>
-      <p>You don&rsquo;t need everything figured out before contacting me. You don&rsquo;t need a perfect brief, all the right words, or even a clear idea of exactly what you want yet.</p>
-      <p>Just tell me what you can, in whatever way feels comfortable. We can take our time, talk things through properly and work out the details together.</p>
-      <p class="calm-close">There&rsquo;s no pressure to get it right from the start. We&rsquo;ll figure it out together.</p>
-      <div class="calm-sign-row">
-        <picture><source srcset="sam-coupe-avatar.webp" type="image/webp" /><img class="calm-avatar" src="sam-coupe-avatar.jpg" width="160" height="160" alt="Sam Coupe" loading="lazy" /></picture>
-        <p class="calm-sign">&mdash; Sam, DJH</p>
-      </div>
-    </section>
 
     <!-- Ways to start -->
     <section class="start" aria-labelledby="start-title">
@@ -647,7 +650,6 @@
           <span class="start-go">Go to the form &darr;</span>
         </a>
       </div>
-      <p class="start-call">Rather talk it through first? <a href="https://calendly.com/djhvsuls" target="_blank" rel="noopener">Book a free call</a>.</p>
     </section>
 
     <!-- FORM -->
@@ -787,6 +789,46 @@
       <a href="/" class="success-back">← Back to Portfolio</a>
     </div>
 
+    <!-- Info pills -->
+    <div class="info-pills">
+      <div class="info-pill"><span>2–8 Day Turnaround After Filming</span></div>
+      <div class="info-pill"><span>Revisions Included</span></div>
+      <div class="info-pill"><span>100% Human. No AI.</span></div>
+      <div class="info-pill"><span>Nottinghamshire, UK · GMT</span></div>
+      <div class="info-pill"><span>On-Location Filming · East Midlands</span></div>
+      <div class="info-pill"><span>Reply within 24 hours</span></div>
+    </div>
+
+    <!-- Post production note -->
+    <div class="post-note">
+      <strong>Filming & post-production available:</strong> I can film on location — cars, property, products — or edit footage you already have. Either way, I do the editing, grading and sound design myself. Just say which you need in your brief.
+    </div>
+
+    <!-- What Happens Next -->
+    <div class="whn">
+      <div class="whn-title">What Happens Next</div>
+      <div class="whn-steps">
+        <div class="whn-step"><span class="whn-num">1</span><div><strong>You send a brief</strong><p>Build your edit or fill in the form &mdash; whatever&rsquo;s easiest. Takes a couple of minutes.</p></div></div>
+        <div class="whn-step"><span class="whn-num">2</span><div><strong>I reply within 24 hours</strong><p>I&rsquo;ll come back with how I&rsquo;d approach it, a price and any questions &mdash; no obligation.</p></div></div>
+        <div class="whn-step"><span class="whn-num">3</span><div><strong>We lock it in</strong><p>Once we&rsquo;ve agreed what&rsquo;s included and when, payment confirms the booking. The finished video is usually with you 2&ndash;8 days after filming.</p></div></div>
+      </div>
+    </div>
+
+    <!-- Reassurance -->
+    <section class="calm" aria-labelledby="calm-title">
+      <div class="calm-eyebrow">No pressure</div>
+      <h2 class="calm-title" id="calm-title">A little unsure about reaching out?</h2>
+      <p class="calm-thought">&ldquo;What if I get something wrong? What if I don&rsquo;t explain myself properly, or don&rsquo;t know how to answer something?&rdquo;</p>
+      <p>Honestly, don&rsquo;t worry. I know what it&rsquo;s like to overthink things or feel unsure about reaching out.</p>
+      <p>You don&rsquo;t need everything figured out before contacting me. You don&rsquo;t need a perfect brief, all the right words, or even a clear idea of exactly what you want yet.</p>
+      <p>Just tell me what you can, in whatever way feels comfortable. We can take our time, talk things through properly and work out the details together.</p>
+      <p class="calm-close">There&rsquo;s no pressure to get it right from the start. We&rsquo;ll figure it out together.</p>
+      <div class="calm-sign-row">
+        <picture><source srcset="sam-coupe-avatar.webp" type="image/webp" /><img class="calm-avatar" src="sam-coupe-avatar.jpg" width="160" height="160" alt="Sam Coupe" loading="lazy" /></picture>
+        <p class="calm-sign">&mdash; Sam, DJH</p>
+      </div>
+    </section>
+
   </div>
 
   <!-- FOOTER -->
@@ -796,7 +838,7 @@
       ·
       <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
     </span>
-    <span class="footer-copy">contact@djhvsuls.uk · © 2026 DJHVSULS · Nottinghamshire, UK</span>
+    <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> · © 2026 DJHVSULS · Nottinghamshire, UK</span>
   </footer>
   </div><!-- /#pagewrap -->
 
@@ -824,9 +866,9 @@
         if (!step) return true;
         const required = step.querySelectorAll('[required]');
         for (const field of required){
-          if (!field.value || (field.type === 'radio' && !step.querySelector('input[name="'+field.name+'"]:checked'))){
+          if (!field.checkValidity()){   // also catches mistyped emails, which used to block Send with no message
             field.classList.add('step-error');
-            field.focus();
+            field.reportValidity();
             setTimeout(()=>field.classList.remove('step-error'), 2000);
             return false;
           }
@@ -838,6 +880,11 @@
         btn.addEventListener('click', () => {
           if (validateStep(current)) showStep(+btn.dataset.next);
         });
+      });
+      // Enter moves to the next step instead of trying to send a half-finished form
+      document.getElementById('contact-form').addEventListener('keydown', e => {
+        const next = steps[current - 1].querySelector('.step-next');
+        if (e.key === 'Enter' && e.target.matches('input') && next){ e.preventDefault(); next.click(); }
       });
       document.querySelectorAll('.step-back').forEach(btn => {
         btn.addEventListener('click', () => showStep(+btn.dataset.back));
@@ -1079,11 +1126,17 @@
   </script>
 
   <script>
-    /* Arriving from the Try DJH for £50 offer (contact?enquiry=try-djh): pick it in the form and label the email */
+    /* Arriving from a quote button (contact?enquiry=<service option value>): pick that service in the form.
+       Arriving from the Try DJH for £50 offer (contact?enquiry=try-djh): pick it and label the email */
     (function(){
       var q = new URLSearchParams(location.search);
-      var en = q.get('enquiry'); if (en !== 'try-djh' && en !== 'first-film') return;
-      var sel = document.getElementById('project_type');
+      var en = q.get('enquiry'), sel = document.getElementById('project_type');
+      if (en !== 'try-djh' && en !== 'first-film') {
+        if (!Array.from(sel.options).some(function(o){ return o.value && o.value === en; })) return;
+        sel.value = en;
+        setTimeout(function(){ document.querySelector('.form-title').scrollIntoView({ behavior:'smooth', block:'start' }); }, 1000);
+        return;
+      }
       if (sel) sel.value = 'Try DJH \u2013 \u00a350';
       var b1 = document.getElementById('b1'); if (b1) b1.checked = true;
       var subj = document.querySelector('#contact-form input[name="subject"]');
@@ -1488,7 +1541,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="LogoDJH_for_pfp.png" alt="DJHVSULS">'+
+        '<img src="logo.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+

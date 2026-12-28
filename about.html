@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Samuel Coupe | DJHVSULS</title>
-  <meta name="description" content="Sam Coupe (DJHVSULS) &mdash; self-taught video editor, motion designer and videographer based in Nottinghamshire, with a focus on automotive work." />
+  <title>Sam Coupe, Video Editor &amp; Videographer | DJHVSULS</title>
+  <meta name="description" content="Sam Coupe is a self-taught video editor and videographer in Nottinghamshire, editing since 2020, with 100+ projects delivered and a focus on automotive work." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <meta property="og:site_name" content="DJHVSULS" />
-  <meta property="og:title" content="About Samuel Coupe | DJHVSULS" />
-  <meta property="og:description" content="Sam Coupe (DJHVSULS) &mdash; self-taught video editor, motion designer and videographer based in Nottinghamshire, with a focus on automotive work." />
-  <meta property="og:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta property="og:title" content="Sam Coupe, Video Editor &amp; Videographer | DJHVSULS" />
+  <meta property="og:description" content="Sam Coupe is a self-taught video editor and videographer in Nottinghamshire, editing since 2020, with 100+ projects delivered and a focus on automotive work." />
+  <meta property="og:image" content="https://djhvsuls.uk/share.jpg" />
   <meta property="og:url" content="https://djhvsuls.uk/about" />
   <link rel="canonical" href="https://djhvsuls.uk/about" />
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:image" content="https://djhvsuls.uk/LogoDJH_for_pfp.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://djhvsuls.uk/share.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Arimo:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -239,6 +239,12 @@
     .about-page { max-width:1000px; margin:0 auto; padding:5rem 2.5rem; }
     .about-lead { font-size:1.15rem; color:var(--white); line-height:1.7; margin-bottom:2.5rem; font-weight:300; }
     .about-body p { font-size:.92rem; color:var(--grey-mid); line-height:1.85; margin-bottom:1.3rem; }
+    .about-shot { float:right; width:min(42%,360px); margin:.4rem 0 1.5rem 2.5rem; }
+    .about-shot img { display:block; width:100%; height:auto; border:1px solid var(--border); border-radius:4px; }
+    .about-shot figcaption { margin-top:.6rem; font-size:.75rem; color:var(--grey-mid); }
+    .about-shot figcaption a { color:var(--gold); }
+    .about-body::after { content:""; display:block; clear:both; }
+    @media(max-width:700px){ .about-shot { float:none; width:100%; max-width:420px; margin:0 0 1.75rem; } }
     .about-body strong { color:var(--white); font-weight:700; }
     .about-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--border); border:1px solid var(--border); margin:3rem 0; }
     .about-stats .sg-box { background:var(--mid); padding:1.75rem; }
@@ -395,26 +401,59 @@
       .tx-box,.tx-label,.tx-bar span{ transition:none !important; }
     }
   </style>
-  <!-- v20260909000000 --></head>
+  <!-- v20260909000000 -->  <style>
+    /* menu groups: Work With Me / For Editors (native <details>, only one open at a time) */
+    .nav-right.sm-panel { justify-content:safe center; }
+    .nav-group { width:100%; }
+    .nav-group > summary { cursor:pointer; list-style:none; user-select:none; }
+    .nav-group > summary::-webkit-details-marker { display:none; }
+    .nav-group > summary svg { width:.42em; height:.42em; align-self:center; margin-left:auto; flex-shrink:0; color:var(--gold); transition:transform .3s; }
+    .nav-group[open] > summary svg { transform:rotate(180deg); }
+    .nav-sub { margin:.5rem 0 1.1rem; padding:.7rem 1.2rem; background:#17130c; border:1px solid rgba(233,200,64,.2); border-radius:4px; }
+    .nav-group[open] .nav-sub { animation:navsub .35s cubic-bezier(.2,.8,.2,1); }
+    @keyframes navsub { from { opacity:0; transform:translateY(-8px); } }
+    .nav-right.sm-panel .nav-sub .nav-link { font-size:clamp(1.4rem,3vw,1.75rem); line-height:1.3; padding:.14em 0; }
+    body.menu-open .nav-right.sm-panel .nav-sub .nav-link { transition-delay:0s; }
+    .nav-right.sm-panel .nav-link::before { content:none; }
+    .nav-right.sm-panel .nav-sub .nav-link::after { display:none; }
+    .nav-right.sm-panel .nav-sub .nav-link:hover { color:var(--gold); }
+    .nav-right.sm-panel .nav-link:focus-visible { outline:2px solid var(--gold); outline-offset:4px; border-radius:2px; }
+    .nav-right.sm-panel .nav-overlay-extra, .nav-overlay-signup { width:100%; }
+    .nav-right.sm-panel .nav-link::after { left:0; }
+    .nav-right.sm-panel .nav-link:hover::after { width:100%; }
+    .nav-group > summary.nav-link::after { display:none; }
+    @media(prefers-reduced-motion:reduce){ .nav-group[open] .nav-sub { animation:none; } }
+  </style>
+</head>
 <body>
   <nav id="nav" class="solid">
-    <a href="/" class="nav-logo"><img src="LogoDJH_for_pfp.png" alt="DJHVSULS" /></a>
+    <a href="/" class="nav-logo"><img src="logo.png" alt="DJHVSULS" /></a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
       <div class="sm-prelayer sm-prelayer-1"></div>
       <div class="sm-prelayer sm-prelayer-2"></div>
     </div>
     <div class="nav-right sm-panel">
-      <a href="services" class="nav-link" data-num="01">Services</a>
-      <a href="shop" class="nav-link" data-num="02">Shop</a>
-      <a href="about" class="nav-link active" data-num="03">About</a>
-      <a href="cars" class="nav-link" data-num="04">Cars</a>
-      <a href="motion" class="nav-link" data-num="05">Motion</a>
-      <a href="specads" class="nav-link" data-num="06">Spec Ads</a>
-      <a href="bts" class="nav-link" data-num="07">BTS</a>
-      <a href="photos" class="nav-link" data-num="08">Photos</a>
-      <a href="gear" class="nav-link" data-num="09">Gear</a>
-      <a href="tips" class="nav-link" data-num="10">Tips</a>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">Work With Me <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="services" class="nav-link">Services</a>
+          <a href="cars" class="nav-link">Cars</a>
+          <a href="motion" class="nav-link">Motion</a>
+          <a href="specads" class="nav-link">Spec Ads</a>
+          <a href="photos" class="nav-link">Photos</a>
+        </div>
+      </details>
+      <details class="nav-group" name="site-menu">
+        <summary class="nav-link">For Editors <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 3.5l5 5 5-5"/></svg></summary>
+        <div class="nav-sub">
+          <a href="shop" class="nav-link">Shop</a>
+          <a href="gear" class="nav-link">Gear</a>
+          <a href="tips" class="nav-link">Tips</a>
+        </div>
+      </details>
+      <a href="bts" class="nav-link">Behind The Scenes</a>
+      <a href="about" class="nav-link active" aria-current="page">About</a>
       <div class="nav-overlay-extra">
         <span class="noe-label">Get in touch</span>
         <a href="mailto:contact@djhvsuls.uk">contact@djhvsuls.uk</a>
@@ -437,7 +476,7 @@
     <a href="/" class="back-link">&larr; Back to Home</a>
     <div class="eyebrow">About</div>
     <h1 class="h-xl">Sam Coupe<br/><span class="gold">/ DJHVSULS</span></h1>
-    <p class="body-txt">Video editor, motion designer and videographer based in Nottinghamshire, UK, with a focus on automotive work.</p>
+    <p class="body-txt">Videographer and video editor based in Nottinghamshire, UK, with a focus on automotive work and the motion design skills to back it up.</p>
     <picture class="about-photo">
       <source srcset="sam-coupe-djhvsuls.webp" type="image/webp" />
       <img src="sam-coupe-djhvsuls.jpg" width="900" height="900" alt="Sam Coupe of DJHVSULS holding his DJI Osmo Pocket 4P rig" fetchpriority="high" />
@@ -448,6 +487,10 @@
     <div class="about-avail">Available for new projects &mdash; now</div>
     <p class="about-lead">I started editing in May 2020 &mdash; completely self-taught, no film school, no shortcuts. Six years later I&rsquo;ve built an audience of 899,000+ organic views and delivered over 100 projects for 50+ clients.</p>
     <div class="about-body">
+      <figure class="about-shot">
+        <img src="sam-coupe-event.jpg" width="800" height="1000" alt="Sam Coupe at a car event, wearing a DJHVSULS.UK hoodie" loading="lazy" />
+        <figcaption>Photo: <a href="https://www.instagram.com/thomashedgephotography/" target="_blank" rel="noopener">@thomashedgephotography</a></figcaption>
+      </figure>
       <p>DJHVSULS is just me. I plan the shoot, film it, edit it, grade it and do the sound design myself &mdash; no handoffs, nothing outsourced. The person you message is the person making your video, so you never explain your brief twice or wait on someone else to reply.</p>
       <p>I learned my trade making content for some of the most competitive, editing-heavy corners of the internet, where work had to perform or it disappeared. Product showcase videos that sold out client stock within hours. Edits that filled commission slots within 15 minutes of opening. That focus on what actually <strong>works</strong> is what I bring to every project now.</p>
       <p>Today my focus is <strong>automotive and commercial content</strong>: car edits, dealership social media, and product and brand work. I can handle <strong>filming and full post-production</strong> &mdash; stabilised 4K on location across the East Midlands &mdash; or just the edit, using footage you send from anywhere. Either way, it comes back graded, sound-designed and exported ready for wherever it&rsquo;s going.</p>
@@ -490,7 +533,7 @@
 
   <footer>
     <div class="footer-inner">
-      <img src="LogoDJH_for_pfp.png" alt="DJHVSULS" />
+      <img src="logo.png" alt="DJHVSULS" />
       <div class="footer-social">
         <a href="services">Services</a>
         <a href="shop">Shop</a>
@@ -509,7 +552,7 @@
         &middot;
         <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
       </span>
-      <span class="footer-copy">contact@djhvsuls.uk &middot; &copy; 2026 DJHVSULS &middot; Nottinghamshire, UK</span>
+      <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2026 DJHVSULS &middot; Nottinghamshire, UK</span>
     </div>
   </footer>
   </div><!-- /#pagewrap -->
@@ -1223,7 +1266,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="LogoDJH_for_pfp.png" alt="DJHVSULS">'+
+        '<img src="logo.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+
