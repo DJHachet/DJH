@@ -23,7 +23,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --gold: #E9C840; --gold-dim: #c9a928; --white: #F0EFE9;
-      --grey: rgba(240,239,233,0.4); --grey-mid: rgba(240,239,233,0.62);
+      --grey: rgba(240,239,233,0.54); --grey-mid: rgba(240,239,233,0.62);
       --black: #090909; --mid: #111111; --mid2: #161616;
       --border: rgba(255,255,255,0.07);
     }
@@ -69,11 +69,11 @@
     .footer-inner img { height:24px; opacity:.5; }
     .footer-right { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
     .footer-social { display:flex; gap:1.25rem; flex-wrap:wrap; justify-content:center; }
-    .footer-social a { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.2); text-decoration:none; transition:color .2s; }
-    .footer-social a:hover { color:var(--grey); }
-    .footer-copy { font-size:.7rem; color:rgba(255,255,255,.18); }
+    .footer-social a { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); text-decoration:none; transition:color .2s; }
+    .footer-social a:hover { color:var(--gold); }
+    .footer-copy { font-size:.7rem; color:rgba(255,255,255,.55); }
     .footer-legal { color:inherit; text-decoration:none; border-bottom:1px solid rgba(255,255,255,0.15); transition:border-color .2s,color .2s; }
-    .footer-legal:hover { color:var(--grey); border-color:var(--grey); }
+    .footer-legal:hover { color:var(--gold); border-color:var(--gold); }
 
     .modal { display:none; position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.95); align-items:center; justify-content:center; padding:2rem; }
     .modal.open { display:flex; }
@@ -355,7 +355,7 @@
 </head>
 <body>
   <nav id="nav" class="solid">
-    <a href="/" class="nav-logo"><img src="logo.png" alt="DJHVSULS" /></a>
+    <a href="/" class="nav-logo"><img src="logo-small.png" alt="DJHVSULS" /></a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
       <div class="sm-prelayer sm-prelayer-1"></div>
@@ -399,7 +399,7 @@
     </div>
   </nav>
 
-  <div id="pagewrap" class="page-tx" data-page="FREE CLIP PACKS">
+  <div id="pagewrap" role="main" class="page-tx" data-page="FREE CLIP PACKS">
   <section class="page-hero">
     <a href="shop" class="prod-back" style="display:inline-block;margin-bottom:1.4rem;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--grey);text-decoration:none;">&larr; Back to Shop</a>
   </section>
@@ -427,7 +427,7 @@
 
   <footer>
     <div class="footer-inner">
-      <img src="logo.png" alt="DJHVSULS" />
+      <img src="logo-small.png" alt="DJHVSULS" />
       <div class="footer-social">
         <a href="services">Services</a>
         <a href="shop">Shop</a>
@@ -444,7 +444,7 @@
         &middot;
         <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
       </span>
-      <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2026 DJHVSULS &middot; Nottinghamshire, UK</span>
+      <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2027 DJHVSULS &middot; Nottinghamshire, UK</span>
     </div>
   </footer>
   </div><!-- /#pagewrap -->
@@ -1011,7 +1011,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="logo.png" alt="DJHVSULS">'+
+        '<img src="logo-small.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+

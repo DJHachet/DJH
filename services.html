@@ -23,7 +23,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --gold: #E9C840; --gold-dim: #c9a928; --white: #F0EFE9;
-      --grey: rgba(240,239,233,0.4); --grey-mid: rgba(240,239,233,0.62);
+      --grey: rgba(240,239,233,0.54); --grey-mid: rgba(240,239,233,0.62);
       --black: #090909; --mid: #111111; --mid2: #161616;
       --border: rgba(255,255,255,0.07);
     }
@@ -69,11 +69,11 @@
     .footer-inner img { height:24px; opacity:.5; }
     .footer-right { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
     .footer-social { display:flex; gap:1.25rem; flex-wrap:wrap; justify-content:center; }
-    .footer-social a { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.2); text-decoration:none; transition:color .2s; }
-    .footer-social a:hover { color:var(--grey); }
-    .footer-copy { font-size:.7rem; color:rgba(255,255,255,.18); }
+    .footer-social a { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); text-decoration:none; transition:color .2s; }
+    .footer-social a:hover { color:var(--gold); }
+    .footer-copy { font-size:.7rem; color:rgba(255,255,255,.55); }
     .footer-legal { color:inherit; text-decoration:none; border-bottom:1px solid rgba(255,255,255,0.15); transition:border-color .2s,color .2s; }
-    .footer-legal:hover { color:var(--grey); border-color:var(--grey); }
+    .footer-legal:hover { color:var(--gold); border-color:var(--gold); }
 
     .modal { display:none; position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.95); align-items:center; justify-content:center; padding:2rem; }
     .modal.open { display:flex; }
@@ -225,6 +225,8 @@
     .svc-uni-item:hover { border-color:var(--gold); }
     .svc-uni-item h3 { font-family:'Bebas Neue',sans-serif; font-size:1.15rem; letter-spacing:.04em; color:var(--white); margin-bottom:.5rem; }
     .svc-uni-item p { font-size:.82rem; color:var(--grey-mid); line-height:1.65; }
+    .svc-faq { grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); }
+    .svc-faq .svc-more { display:table; margin-top:.6rem; }
     .cta-strip { padding:5rem 2.5rem; text-align:center; border-bottom:1px solid var(--border); }
     .cta-strip h2 { margin-bottom:1.25rem; }
     .cta-strip p { max-width:460px; margin:0 auto 2rem; }
@@ -381,7 +383,7 @@
 </head>
 <body>
   <nav id="nav" class="solid">
-    <a href="/" class="nav-logo"><img src="logo.png" alt="DJHVSULS" /></a>
+    <a href="/" class="nav-logo"><img src="logo-small.png" alt="DJHVSULS" /></a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
       <div class="sm-prelayer sm-prelayer-1"></div>
@@ -425,7 +427,7 @@
     </div>
   </nav>
 
-  <div id="pagewrap" class="page-tx" data-page="SERVICES">
+  <div id="pagewrap" role="main" class="page-tx" data-page="SERVICES">
   <section class="page-hero">
     <a href="/" class="back-link">&larr; Back to Home</a>
     <div class="eyebrow">Services</div>
@@ -540,6 +542,22 @@
     </div>
   </section>
 
+  <section class="svc-section" id="local">
+    <div class="svc-head">
+      <div class="svc-cat-label">Nottinghamshire &amp; East Midlands</div>
+      <h2 class="svc-cat-title">Videographer in Nottingham, Derby &amp; the East Midlands</h2>
+      <p class="svc-cat-sub">I&rsquo;m Sam, a freelance videographer and video editor based in Nottinghamshire. These are the things people usually want to know before they book.</p>
+    </div>
+    <div class="svc-uni-grid svc-faq">
+      <div class="svc-uni-item"><h3>Where do you film?</h3><p>On location across Nottingham, Derby, Mansfield, Newark and the wider East Midlands. Further away is welcome too, just ask. <a href="about" class="svc-more">See the area I cover &rarr;</a></p></div>
+      <div class="svc-uni-item"><h3>Do you film for car dealerships?</h3><p>Yes. I film walkarounds for your listings and short-form edits for Instagram, TikTok and YouTube, from the same visit if you want both. Monthly, or as and when you need it. <a href="cars" class="svc-more">See my car videos &rarr;</a></p></div>
+      <div class="svc-uni-item"><h3>Can you edit footage I already have?</h3><p>Yes. Send it from anywhere and I&rsquo;ll edit, grade and sound-design it. You don&rsquo;t need to be local for editing.</p></div>
+      <div class="svc-uni-item"><h3>How long does a video take?</h3><p>Usually 2&ndash;8 days after filming, or after I have your footage. We agree the date when you book.</p></div>
+      <div class="svc-uni-item"><h3>How do I get a price?</h3><p>Tell me what you need and roughly what you want to spend. I&rsquo;ll reply within 24 hours with a price and no obligation. <a href="contact" class="svc-more">Get a quote &rarr;</a></p></div>
+      <div class="svc-uni-item"><h3>How does payment work?</h3><p>Smaller projects are paid in full upfront. Larger ones take a 50% deposit, with the balance on completion.</p></div>
+    </div>
+  </section>
+
   <section class="cta-strip reveal">
     <h2 class="h-lg">Something in mind?<br/><span class="gold">Let&rsquo;s talk.</span></h2>
     <p class="body-txt">Tell me what you need and roughly what you want to spend. I&rsquo;ll reply within 24 hours with what I&rsquo;d suggest and a price &mdash; no obligation, no hard sell.</p>
@@ -548,7 +566,7 @@
 
   <footer>
     <div class="footer-inner">
-      <img src="logo.png" alt="DJHVSULS" />
+      <img src="logo-small.png" alt="DJHVSULS" />
       <div class="footer-social">
         <a href="services">Services</a>
         <a href="shop">Shop</a>
@@ -560,6 +578,9 @@
         <a href="photos">Photos</a>
         <a href="gear">Gear</a>
         <a href="tips">Tips</a>
+        <a href="free-packs">Free Clips</a>
+        <a href="quality-guide">Instagram Quality Guide</a>
+        <a href="starter">Starter Guide</a>
         <a href="contact">Contact</a>
       </div>
       <span class="footer-copy">
@@ -567,7 +588,7 @@
         &middot;
         <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
       </span>
-      <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2026 DJHVSULS &middot; Nottinghamshire, UK</span>
+      <span class="footer-copy"><a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2027 DJHVSULS &middot; Nottinghamshire, UK</span>
     </div>
   </footer>
   </div><!-- /#pagewrap -->
@@ -1134,7 +1155,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="logo.png" alt="DJHVSULS">'+
+        '<img src="logo-small.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+

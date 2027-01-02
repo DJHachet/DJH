@@ -139,7 +139,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --gold: #E9C840; --gold-dim: #c9a928; --white: #F0EFE9;
-      --grey: rgba(240,239,233,0.4); --grey-mid: rgba(240,239,233,0.62);
+      --grey: rgba(240,239,233,0.54); --grey-mid: rgba(240,239,233,0.62);
       --black: #090909; --mid: #111111; --mid2: #161616;
       --border: rgba(255,255,255,0.07);
     }
@@ -185,11 +185,11 @@
     .footer-inner img { height:24px; opacity:.5; }
     .footer-right { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
     .footer-social { display:flex; gap:1.25rem; flex-wrap:wrap; justify-content:center; }
-    .footer-social a { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.2); text-decoration:none; transition:color .2s; }
-    .footer-social a:hover { color:var(--grey); }
-    .footer-copy { font-size:.7rem; color:rgba(255,255,255,.18); }
+    .footer-social a { font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); text-decoration:none; transition:color .2s; }
+    .footer-social a:hover { color:var(--gold); }
+    .footer-copy { font-size:.7rem; color:rgba(255,255,255,.55); }
     .footer-legal { color:inherit; text-decoration:none; border-bottom:1px solid rgba(255,255,255,0.15); transition:border-color .2s,color .2s; }
-    .footer-legal:hover { color:var(--grey); border-color:var(--grey); }
+    .footer-legal:hover { color:var(--gold); border-color:var(--gold); }
 
     .modal { display:none; position:fixed; inset:0; z-index:1000; background:rgba(0,0,0,.95); align-items:center; justify-content:center; padding:2rem; }
     .modal.open { display:flex; }
@@ -329,7 +329,7 @@
     .hero .vit-eyebrow { color:rgba(9,9,9,0.65) !important; }
     .hero .vit-sub { color:rgba(9,9,9,0.7) !important; }
     .hero .h-stat-n { color:var(--black) !important; }
-    .hero .h-stat-l { color:rgba(9,9,9,0.6) !important; }
+    .hero .h-stat-l { color:rgba(9,9,9,.68) !important; }
     .hero .hero-bottom .h-div { background:rgba(9,9,9,0.25) !important; } .hero hr, .hero .divider { border-color:rgba(9,9,9,0.2) !important; background:rgba(9,9,9,0.2) !important; }
     .hero-bg { position:absolute; inset:0; z-index:0; }
     .hero-bg video { position:absolute; top:50%; left:50%; min-width:100%; min-height:100%; width:auto; height:auto; transform:translate(-50%,-50%); object-fit:cover; }
@@ -750,7 +750,7 @@
   </script>
 
   <nav id="nav">
-    <a href="/" class="nav-logo"><img src="logo.png" alt="DJHVSULS" /></a>
+    <a href="/" class="nav-logo"><img src="logo-small.png" alt="DJHVSULS" /></a>
     <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div class="sm-prelayers" aria-hidden="true">
       <div class="sm-prelayer sm-prelayer-1"></div>
@@ -794,7 +794,7 @@
     </div>
   </nav>
 
-  <div id="pagewrap" class="page-tx" data-page="HOME">
+  <div id="pagewrap" role="main" class="page-tx" data-page="HOME">
   <section class="hero">
     <div class="hero-content" style="width:100%;">
       <h1 class="vit-eyebrow"><span style="white-space:nowrap">Video Editor</span> &middot; <span style="white-space:nowrap">Videographer</span> &middot; <span style="white-space:nowrap">Automotive Focused</span> &middot; <span style="white-space:nowrap">Nottinghamshire</span></h1>
@@ -827,7 +827,7 @@
   <section class="cat reveal">
     <div class="cat-media">
       <div class="vid-16-9" onclick="openModal('FRaIxEQhnhg')">
-        <iframe src="https://www.youtube.com/embed/FRaIxEQhnhg?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=FRaIxEQhnhg&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="BMW M2 Competition"></iframe>
+        <iframe data-src="https://www.youtube.com/embed/FRaIxEQhnhg?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=FRaIxEQhnhg&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="BMW M2 Competition"></iframe>
         <div class="vid-overlay"></div>
         <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       </div>
@@ -844,7 +844,7 @@
   <section class="cat flip reveal">
     <div class="cat-media">
       <div class="vid-16-9" onclick="openModal('Ze3OTdAvyrU')">
-        <iframe src="https://www.youtube.com/embed/Ze3OTdAvyrU?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=Ze3OTdAvyrU&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="Motion Design"></iframe>
+        <iframe data-src="https://www.youtube.com/embed/Ze3OTdAvyrU?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=Ze3OTdAvyrU&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="Motion Design"></iframe>
         <div class="vid-overlay"></div>
         <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       </div>
@@ -861,7 +861,7 @@
   <section class="cat reveal">
     <div class="cat-media">
       <div class="vid-16-9" onclick="openModal('KC96HBwx8Hc')">
-        <iframe src="https://www.youtube.com/embed/KC96HBwx8Hc?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=KC96HBwx8Hc&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="Spec Ads"></iframe>
+        <iframe data-src="https://www.youtube.com/embed/KC96HBwx8Hc?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=KC96HBwx8Hc&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="Spec Ads"></iframe>
         <div class="vid-overlay"></div>
         <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       </div>
@@ -882,7 +882,7 @@
   <section class="cat flip reveal">
     <div class="cat-media portrait">
       <div class="vid-9-16" onclick="openModal('FApIoRqIEHQ', true)">
-        <iframe src="https://www.youtube.com/embed/FApIoRqIEHQ?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=FApIoRqIEHQ&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="Behind The Scenes"></iframe>
+        <iframe data-src="https://www.youtube.com/embed/FApIoRqIEHQ?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=FApIoRqIEHQ&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" allow="autoplay; encrypted-media" title="Behind The Scenes"></iframe>
         <div class="vid-overlay"></div>
         <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
       </div>
@@ -993,7 +993,7 @@
 
   <footer>
     <div class="footer-inner">
-      <img src="logo.png" alt="DJHVSULS" />
+      <img src="logo-small.png" alt="DJHVSULS" />
       <div class="footer-social">
         <a href="services">Services</a>
         <a href="shop">Shop</a>
@@ -1005,6 +1005,9 @@
         <a href="photos">Photos</a>
         <a href="gear">Gear</a>
         <a href="tips">Tips</a>
+        <a href="free-packs">Free Clips</a>
+        <a href="quality-guide">Instagram Quality Guide</a>
+        <a href="starter">Starter Guide</a>
         <a href="contact">Contact</a>
       </div>
       <span class="footer-copy">
@@ -1012,7 +1015,7 @@
         &middot;
         <a href="terms" class="footer-legal">Terms &amp; Conditions</a>
       </span>
-      <span class="footer-copy">Established 2020 &middot; <a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2026 DJHVSULS. All rights reserved. &middot; Nottinghamshire, UK</span>
+      <span class="footer-copy">Established 2020 &middot; <a href="mailto:contact@djhvsuls.uk" class="footer-legal">contact@djhvsuls.uk</a> &middot; &copy; 2027 DJHVSULS. All rights reserved. &middot; Nottinghamshire, UK</span>
     </div>
   </footer>
   </div><!-- /#pagewrap -->
@@ -1775,7 +1778,7 @@
     dm.setAttribute('data-lenis-prevent','');
     dm.innerHTML =
       '<div class="be-wrap"><div class="be-head be-inner">'+
-        '<img src="logo.png" alt="DJHVSULS">'+
+        '<img src="logo-small.png" alt="DJHVSULS">'+
         '<span class="be-mode">Build your edit</span>'+
         '<span class="be-scn" id="be-scn">Scene 1 of 6</span>'+
         '<button type="button" class="be-close" id="be-close" aria-label="Close">\u2715</button>'+
@@ -2263,5 +2266,15 @@
 
   </script>
 
+  <script>
+    /* load each preview video only when it is about to scroll into view */
+    (function(){
+      var load=function(f){ f.src=f.dataset.src; f.removeAttribute('data-src'); };
+      var vids=document.querySelectorAll('iframe[data-src]');
+      if(!('IntersectionObserver' in window)){ vids.forEach(load); return; }
+      var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ io.unobserve(e.target); load(e.target); } }); },{rootMargin:'300px 0px'});
+      vids.forEach(function(f){ io.observe(f); });
+    })();
+  </script>
 </body>
 </html>
